@@ -495,153 +495,99 @@ margin-left: 180px;
     font-style: italic;
 } */
 
+
 .container3{
-    width: 85%;
-    height: 90vh;
+    width: 90%;
+    position: relative;
     margin: auto;
-    position: relative;
-    overflow: auto;
-    background-color: #1b0d0d;
-    margin-top: -25px;
+    margin-top: 100px;
 }
 
-.container3 .container3_sec1{
-    width: 63%;
-    height: 90vh;
+.container3_content{
+    width: 100%;
     overflow: auto;
-    float: left;
+    
 }
- .container3 .container3_sec2{
-    position: relative;
-    height: 90%;
-    width: 36%;
-    margin-left: 1%;
-    background-image: url(../img/hero.png);
-    background-size: cover;
-    float: left;
-    border-radius: 10px;
- }
 
- .container3_sec1 .img1{
-    width: 49.5%;
-    height: 63%;
-    background-image: url(../img/majlis-gathering.png);
-    background-size: cover;
-    float: left;
-    position: relative;
-    border-radius: 10px;
- }
- .container3_sec1 .img2{
-    border-radius: 10px;
-    position: relative;
-    width: 49.5%;
-    height: 63%;
-    background-image: url(../img/friends-feast.png);
-    background-size: cover;
-    float: left;
-    margin-left: 1%;
- }
- .container3_sec1 .img3{
-    border-radius: 10px;
-    position: relative;
-    width: 49.5%;
-    height: 35.5%;
-    background-image: url(../img/traditional-couple.png);
-    background-size: cover;
-    float: left;
-    margin-top: 1%;
- }
- .container3_sec1 .img4{
-    border-radius: 10px;
-    position: relative;
-    width: 49.5%;
-    height: 35.5%;
-    background-image: url(../img/dining-moment.png);
-    background-size: cover;
-    float: left;
-    margin-top: 1%;
-    margin-left: 1%;
- }
 
- .container3_sec1  .sec1_overlay{
-    width: 100%;
-    height: 100%;    
-    position: absolute;
-    background-color: rgba(0, 0, 0, 0.2);
-    visibility: hidden;
-    color: #b2bebe;
-    position: relative;
- }
- .container3_sec1 .img:hover .sec1_overlay{
-    visibility: visible;
- }
- .container3_sec1 .sec1_overlay p{
-    position: absolute;
-    bottom: 10px;
-    right: 20;
-    color: #fffcfc;
-    font-size: 18px;
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    font-weight: bold;
-    font-style: italic;
- }
+.container3_content .dishs{
+     width: 30%;
+    height: 40vh;
+    float: left;
+    font-size: 20px;
+    border-radius: 10px;
+    background-color: #f0e6db;
+     position: relative;
+     margin-bottom: 20px;
+}
 
- .container3_sec2  .sec2_overlay{
-    width: 100%;
-    height: 100%;    
+.container3_content .dish_overlay{
     position: absolute;
-    visibility: hidden;
-    color: #b2bebe;
-    position: relative;
- }
- .container3_sec2:hover .sec2_overlay{
-    visibility: visible;
- }
- .container3_sec2 .sec2_overlay p{
-    position: absolute;
-    bottom: 10px;
-    right: 20;
-    color: #fffcfc;
-    font-size: 18px;
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    font-weight: bold;
-    font-style: italic;
- }
+    color: #e7f1f1;
+    text-align: center;
+    bottom: 2%;
+    left: 4%;
+    /* transform: translate(-50%,-50%); */
+    z-index: 2;
+    display: none;
+}
 
- .container3_sec2::after{
+.container3_content .dishs::after{
     content: "";
+    background-color: #1012129b;
     width: 0;
     height: 0;
-    position: absolute;
-    top: 0;
-    left: 0;
-    visibility: hidden;
-    background-color: rgba(0, 0, 0, 0.2);
- }
-
- .container3_sec2:hover::after{
-    width: 100%;
-    height: 100%;
-    visibility: visible;
-    transition: 0.2s;
- }
- .container3_sec2::before{
-    content: "";
-    width: 0%;
-    height: 0;
-    position: absolute;
     bottom: 0;
-    right: 0;
-    visibility: hidden;
-    background-color: rgba(0, 0, 0, 0.2);
- }
-
- .container3_sec2:hover::before{
+    left: 0;
+    position: absolute;
+    z-index: 1;
+}
+.container3_content .dishs:hover::after{
     width: 100%;
     height: 100%;
-    visibility: visible;
-    transition: 0.1s;
- }
+    transition: 0.2s;
+}
+.container3_content .dishs:hover .dish_overlay{
+    display: block;
+}
+
+
+.container3_content .dish1{
+    margin-left: 3%;
+     background-image: url(../img/majlis-gathering.png);
+     background-size: cover;
+}
+.container3_content .dish3{
+        background-image: url(../img/friends-feast.png);
+    background-size: cover;
+    margin-right: 3%;
+}
+.container3_content .dish2{
+    background-image: url(../img/hero.png);
+    background-size: cover;
+    margin: 0 1.5%;
+}
+
+.container3_content .dish4{
+     background-image: url(../img/traditional-couple.png);
+    background-size: cover;
+    margin-left: 3%;
+}
+.container3_content .dish6{
+    margin-right: 3%;
+    background-image: url(../img/dining-moment.png);
+    background-size: cover;
+}
+.container3_content .dish5{
+    background-image: url(../img/3988286e-ef8e-424a-98db-232c9bdaf04b.webp);
+    background-size: cover;
+    margin: 0 1.5%;
+}
+
+.container3_content .main_course{
+    color: #c7c3a9;
+    font-family: 'Times New Roman', Times, serif;
+}
 
 
 
@@ -1249,7 +1195,7 @@ border-width: 2px;
     width: 100%;
     height: 0;
     position: absolute;
-    top: 0;
+    bottom: 0;
     left: 0;
     background-color: #10121285;
     border-radius: 10px;
